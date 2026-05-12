@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        body{
+            background-color: #e7dfdf;
+        }
+        nav{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        .main{
+            display: grid;
+            grid-template-columns: repeat(3 , 1fr);
+            gap: 20px;
+        }
+        .item{
+            border: 10px solid;
+            border-color: #fff;
+            background-color: #fff;
+            border-radius: 10px;
+            text-align: left;
+
+        }
+        .item img{
+            width: 100%;
+            height: 200px;
+
+        }
+    
+
+      @media (max-width : 900px) {
+         .main{
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+        
+      }
+
+
+        @media (max-width : 600px)  {
+         .main{
+                grid-template-columns: 1fr;
+            }
+      }
+    </style>
+
+</head>
+<body>
+    <nav>
+        <h2>DELICIOUS FOOD</h2>
+        <P>fresh makes evertday</P>
+    </nav>
+   <div class="main">
+    <div class="item">
+        <img src="1.jpg" alt="">
+        <h3>PIZZA</h3>
+        <P>Hot pizza with fresh ingredients</P>
+        <span pri>$12</span>
+    </div>
+
+    <div class="item">
+    <img src="2.webp" alt="">
+            <h3>BURGER</h3>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <span>$8</span>
+  
+      </div>
+
+    <div class="item">
+        <img src="3.webp" alt="">
+        <h3>SALAD</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <span>$12</span>
+    </div>
+
+     <div class="item">
+    <img src="4.jpg" alt="">
+        <h3>PASTA</h3>
+        <P>Hot pizza with fresh ingredients</P>
+        <span>$12</span>
+    </div>
+
+    <div class="item">
+        <img src="5.jpg" alt="">
+            <h3>STEAK</h3>
+            <p>Lorem ipsum dolor sit amet.</p>
+            <span>$8</span>
+  
+      </div>
+
+    <div class="item">
+        <img src="6.jpg">
+        <h3>DESSERT</h3>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <span>$12</span>
+    </div>
+  
+   </div> 
+</body>
+</html>
